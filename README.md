@@ -13,7 +13,7 @@
 
 ```
 sites/topsilvercare/
-├─ index.html                 홈 — 다섯 주제 카드, 핵심 숫자, FAQ
+├─ index.html                 홈 — 다섯 주제 카드, 이용 절차 5단계, 본인부담금 예시, 핵심 숫자, FAQ
 ├─ insurance.html            ① 장기요양보험 안내
 ├─ service.html              ② 방문요양 서비스 백과
 ├─ caregiver.html            ③ 요양보호사 백과
@@ -100,8 +100,10 @@ JSON-LD(홈페이지 `<head>`의 `HomeHealthCareService`)에도 `streetAddress`,
 
 | 바꾸는 값 | 고칠 파일 |
 |---|---|
-| 보험료율, 월 한도액, 본인부담금, 유효기간 | `index.html`(핵심 숫자·FAQ), `insurance.html` |
+| 보험료율, 월 한도액, 본인부담금, 유효기간 | `index.html`(핵심 숫자·본인부담금 예시·FAQ), `insurance.html` |
 | 방문요양 수가, 가족요양, 서비스 비교 | `service.html`, `index.html`(핵심 숫자) |
+| 이용 절차(문의→상담→매칭→시작) | `index.html`(이용 절차 5단계), `service.html`(05절) |
+| 한 달 본인부담금 예시(4·3·2등급) | `index.html`, `service.html`(08절), `insurance.html`(06절) |
 | 자격 교육시간, 최저임금, 처우 | `caregiver.html` |
 | 치매안심센터, 검사비, 예방접종, 기초연금 | `chuncheon.html`, `family.html` |
 | 검색·공유용 설명문 | 각 페이지 `<meta name="description">`, `og:description`, JSON-LD |
