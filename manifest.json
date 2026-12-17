@@ -1,0 +1,17 @@
+{
+  "name": "청아실버케어센터 — 춘천 방문요양 정보백과",
+  "short_name": "청아실버케어센터",
+  "description": "춘천 방문요양 정보백과. 장기요양보험, 방문요양 서비스, 요양보호사, 보호자 상담, 춘천 지역 노인복지 정보를 2026년 12월 기준으로 정리했습니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2C66CE",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
