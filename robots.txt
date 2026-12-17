@@ -1,0 +1,33 @@
+# 청아실버케어센터 — 춘천 방문요양 정보백과
+# 개업 준비 중 공개 정보 페이지입니다.
+
+User-agent: *
+Allow: /
+
+# AI 검색·요약 서비스도 내용을 읽고 인용할 수 있습니다.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# 배포 후 실제 주소로 바꿔 주세요.
+Sitemap: https://topsilvercare.github.io/sitemap.xml
