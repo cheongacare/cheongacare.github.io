@@ -394,6 +394,57 @@ ul.tight li:last-child { border-bottom: 0; }
 ul.tight li b { color: var(--brand-dark); white-space: nowrap; }
 ul.tight li .t { font-size: .93rem; color: var(--ink-soft); }
 
+/* ---------- 이용 절차 스텝 ---------- */
+.steps {
+  list-style: none; padding: 0; margin: 14px 0 0;
+  display: grid; gap: 10px;
+}
+.steps > li {
+  position: relative; margin: 0; padding: 13px 14px;
+  display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
+}
+.steps > li:not(:last-child)::after {
+  content: ""; position: absolute; left: 31px; top: 100%;
+  width: 2px; height: 10px; background: var(--brand-line);
+}
+.steps .step-num {
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--brand-soft); color: var(--brand-dark);
+  border: 1px solid var(--brand-line);
+  font-weight: 800; font-size: 1rem; line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.steps .step-body { min-width: 0; }
+.steps .step-title {
+  margin: 0; padding-top: 7px;
+  font-size: 1rem; font-weight: 800; color: var(--brand-dark); line-height: 1.45;
+}
+.steps .step-desc { margin: 3px 0 0; font-size: .9rem; color: var(--muted); line-height: 1.6; }
+.steps .step-desc strong { color: var(--ink-soft); }
+
+/* ---------- 비용 예시 카드 ---------- */
+.cases { margin: 14px 0 0; }
+.case {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px 16px 12px; margin: 0 0 10px;
+}
+.case:last-child { margin-bottom: 0; }
+.case h3 {
+  margin: 0 0 3px; font-size: 1rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+}
+.case .case-meta { margin: 0 0 10px; font-size: .85rem; color: var(--muted); line-height: 1.5; }
+.case .table-wrap {
+  border: 0; border-radius: 0; margin: 0 0 9px; background: transparent;
+}
+.case table { font-size: .9rem; }
+.case th, .case td { padding: 8px 0; }
+.case th { color: var(--ink-soft); font-weight: 700; padding-right: 12px; }
+.case td .amt { font-weight: 800; color: var(--brand-dark); }
+.case p.small { margin: 0; }
+
 /* ---------- 데스크톱 ---------- */
 @media (min-width: 760px) {
   html.large { font-size: 18px; }
