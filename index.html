@@ -24,7 +24,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="청아실버케어센터">
 <meta property="og:title" content="춘천 방문요양 정보백과 | 청아실버케어센터">
-<meta property="og:description" content="장기요양보험·방문요양·요양보호사·보호자 상담·춘천 노인복지 정보를 2026년 12월 기준으로 정리했습니다.">
+<meta property="og:description" content="장기요양보험·방문요양·요양보호사·보호자 상담·춘천노인복지정보를 2026년 12월 기준으로 정리했습니다.">
 <meta property="og:url" content="https://cheongacare.github.io/">
 <meta property="og:image" content="https://cheongacare.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
       "name": "청아실버케어센터 — 춘천 방문요양 정보백과",
       "alternateName": ["청아실버", "청아센터", "청아케어", "청아실버케어", "춘천 청아실버케어센터"],
       "inLanguage": "ko",
-      "description": "춘천시 방문요양 전문기관 청아실버케어센터가 운영하는 노인 돌봄 정보 사이트. 장기요양보험, 방문요양 서비스, 요양보호사, 보호자 상담, 춘천 지역 노인복지 정보를 2026년 12월 기준으로 정리했습니다.",
+      "description": "춘천시 방문요양 전문기관 청아실버케어센터가 운영하는 노인 돌봄 정보 사이트. 장기요양보험, 방문요양 서비스, 요양보호사, 보호자 상담, 춘천노인복지정보를 2026년 12월 기준으로 정리했습니다.",
       "publisher": {
         "@id": "https://cheongacare.github.io/#organization"
       }
@@ -154,6 +154,7 @@
     </a>
     <div class="topbar-actions">
       <button type="button" class="icon-btn" id="sizeBtn" aria-pressed="false">글씨 크게</button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="sideMenu" aria-label="메뉴 열기"><span class="menu-glyph" aria-hidden="true">☰</span></button>
     </div>
   </div>
 </header>
@@ -250,7 +251,7 @@
             </svg>
           </span>
           <div class="card-body">
-            <h2 class="card-title"><span class="card-num">5.</span>춘천 지역 노인복지 정보</h2>
+            <h2 class="card-title one-line"><span class="card-num">5.</span>춘천노인복지정보</h2>
             <p class="card-desc">치매안심센터, 치매검사비 지원, 예방접종</p>
           </div>
           <span class="card-arrow" aria-hidden="true">›</span>
@@ -504,7 +505,7 @@
       <li><a href="service.html">방문요양 서비스</a></li>
       <li><a href="caregiver.html">요양보호사</a></li>
       <li><a href="family.html">보호자 상담</a></li>
-      <li><a href="chuncheon.html">춘천 노인복지</a></li>
+      <li><a href="chuncheon.html">춘천노인복지정보</a></li>
       <li><a href="family.html#check10">센터 선택 10가지</a></li>
       <li><a href="grading.html">예상 등급 자가진단</a></li>
     </ul>
@@ -517,6 +518,31 @@
   <button type="button" class="btn is-soon" data-soon="개업 후 문자 상담 번호가 연결됩니다. (현재 번호 미정)">문자</button>
   <button type="button" class="btn is-soon" data-soon="개업 후 카카오톡 채널 주소가 안내됩니다.">카톡</button>
 </div>
+<div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+<aside class="drawer" id="sideMenu" role="dialog" aria-modal="true" aria-labelledby="sideMenuTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="drawer-brand">
+      <img src="assets/logo.png" alt="" width="30" height="30">
+      <span id="sideMenuTitle">청아실버케어센터</span>
+    </span>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="메뉴 닫기"><span aria-hidden="true">×</span></button>
+  </div>
+  <nav class="drawer-nav" aria-label="전체 메뉴">
+    <a class="drawer-link is-current" data-page="index.html" href="./" aria-current="page">홈<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="insurance.html" href="insurance.html">장기요양보험<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="service.html" href="service.html">방문요양<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="caregiver.html" href="caregiver.html">요양보호사<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="family.html" href="family.html">가족·보호자<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="family.html" data-frag="#check10" href="family.html#check10">센터 선택 10가지<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="chuncheon.html" href="chuncheon.html">춘천노인복지정보<span class="drawer-arrow" aria-hidden="true">›</span></a>
+    <a class="drawer-link" data-page="grading.html" href="grading.html">예상 등급 자가진단<span class="drawer-arrow" aria-hidden="true">›</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <p>춘천시 방문요양 전문기관</p>
+    <p class="drawer-note">개업 준비 중 · 2026년 12월 기준</p>
+  </div>
+</aside>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/app.js"></script>
