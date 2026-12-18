@@ -308,7 +308,7 @@
 
 | 파일 | 변경 내용 |
 |---|---|
-| `assets/style.css` | `.menu-btn`·`.drawer`·`.drawer-scrim`·`.drawer-head`·`.drawer-nav`·`.drawer-link`·`.drawer-arrow`·`.drawer-foot` 신규, `.card-title.one-line` 신규, 인쇄 시 드로어 숨김, 큰글씨 모드 드로어 폭·글자 크기 보정 |
+| `assets/style.css` | `.menu-btn`·`.drawer`·`.drawer-scrim`·`.drawer-head`·`.drawer-nav`·`.drawer-link`·`.drawer-arrow`·`.drawer-foot` 신규, `.card-title.one-line` 신규, 인쇄 시 드로어 숨김, 큰글씨 모드 드로어 폭·글자 크기 보정. **좁은 화면 상단 줄바꿈 방지** — `.icon-btn`·`.backlink`에 `white-space: nowrap`, 상세 페이지 상호명은 439px 이하에서 숨김(로고·`aria-label` 유지) |
 | `assets/app.js` | 4) 사이드 메뉴 열기/닫기·초점 관리·Esc·Tab 가두기, 5) 현재 페이지 표시 |
 | 7개 HTML | `☰` 버튼, 드로어 마크업(로고·닫기·메뉴 8개·하단 안내), 표기 통일 |
 | `llms.txt`·`manifest.json`·`README.md` | 표기 통일, 파일 설명에 사이드 메뉴 반영 |
@@ -317,6 +317,7 @@
 
 - 7개 HTML 태그 열림/닫힘 균형 이상 없음, 중복 `id` 없음, JSON-LD 7개 모두 JSON 파싱 정상.
 - 모바일 390×844에서 홈 카드 「춘천노인복지정보」 한 줄 표시, `☰` 클릭 → 드로어 열림 → 현재 페이지 강조 → 스크림·`×`·`Esc` 닫힘 동작 확인. `글씨 크게` 모드에서도 드로어 폭·글자 크기가 화면을 넘지 않음.
+- 상세 페이지(`chuncheon.html`)에서도 드로어의 「춘천노인복지정보」가 현재 페이지로 강조되고, 메뉴에서 누르면 그 페이지로 이동하는 것 확인.
 
 ---
 
