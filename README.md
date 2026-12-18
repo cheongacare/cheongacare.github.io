@@ -13,15 +13,17 @@
 
 ```
 sites/topsilvercare/
-├─ index.html                 홈 — 다섯 주제 카드, 이용 절차 5단계, 본인부담금 예시, 핵심 숫자, FAQ
+├─ index.html                 홈 — 다섯 주제 카드, 바로 써 보는 도구, 이용 절차 5단계, 본인부담금 예시, 핵심 숫자, FAQ
 ├─ insurance.html            ① 장기요양보험 안내
 ├─ service.html              ② 방문요양 서비스 백과
 ├─ caregiver.html            ③ 요양보호사 백과
-├─ family.html               ④ 보호자 상담 백과
+├─ family.html               ④ 보호자 상담 백과 (+ 방문요양센터 선택 전 확인할 10가지)
 ├─ chuncheon.html            ⑤ 춘천 지역 노인복지 정보
+├─ grading.html              장기요양 예상 등급 간단 자가진단 (8문항 → 예상 등급·월 한도액·본인부담 15% 참고 금액)
 ├─ assets/
-│  ├─ style.css              전체 스타일 (모바일 우선)
+│  ├─ style.css              전체 스타일 (모바일 우선 · 흰 바탕 + 연한 하늘빛 섹션)
 │  ├─ app.js                 큰글씨 모드, 개업 전 안내 토스트
+│  ├─ grading.js             자가진단 계산·결과 표시
 │  ├─ logo.png               상단 로고 (96px)
 │  ├─ icon-192.png           홈 화면 아이콘
 │  ├─ icon-512.png
@@ -104,6 +106,8 @@ JSON-LD(홈페이지 `<head>`의 `HomeHealthCareService`)에도 `streetAddress`,
 | 방문요양 수가, 가족요양, 서비스 비교 | `service.html`, `index.html`(핵심 숫자) |
 | 이용 절차(문의→상담→매칭→시작) | `index.html`(이용 절차 5단계), `service.html`(05절) |
 | 한 달 본인부담금 예시(4·3·2등급) | `index.html`, `service.html`(08절), `insurance.html`(06절) |
+| 예상 등급 자가진단 문턱·문항 | `grading.html`(문항·한도액 표), `assets/grading.js`(구간·문구) |
+| 방문요양센터 선택 10가지 | `family.html`(#check10), `index.html`(도구 카드) |
 | 자격 교육시간, 최저임금, 처우 | `caregiver.html` |
 | 치매안심센터, 검사비, 예방접종, 기초연금 | `chuncheon.html`, `family.html` |
 | 검색·공유용 설명문 | 각 페이지 `<meta name="description">`, `og:description`, JSON-LD |
@@ -117,7 +121,7 @@ Q&A를 바꾸면 같은 내용이 `<head>`의 JSON-LD `FAQPage`에도 들어 있
 ## 5. 디자인 메모
 
 - 스크린샷의 카드형 목록을 그대로 옮겼습니다: 둥근 정사각 썸네일(88px) + 번호 + 제목 + 회색 설명 + 얇은 구분선.
-- 색은 센터 로고(`assets/logo.png`)의 파랑(`#3373DD`)에서 출발한 팔레트 한 벌입니다. 버튼·강조 `#2C66CE`, 제목·호버 딥네이비 `#123C7A`, 배지·강조 박스 아이스블루 `#E8F1FD`, 바탕 `#F8FAFC`·`#FFFFFF`입니다. 주의를 끌어야 하는 안내에만 따뜻한 앰버(`#8A4C07`)를 남겼습니다.
+- 색은 센터 로고(`assets/logo.png`)의 파랑(`#3373DD`)에서 출발한 팔레트 한 벌입니다. 버튼·강조 `#2C66CE`, 제목·호버 딥네이비 `#123C7A`, 배지·강조 박스 아이스블루 `#E8F1FD`입니다. 2026. 12. 18.에는 흰 바탕(`#FFFFFF`) 위에 아주 연한 하늘빛 섹션 배경(`#F6FAFF`·`#EDF4FF`)을 번갈아 두고, 흰 카드·은은한 파랑 테두리(`#DCE8FA`)·진한 네이비 글씨로 농도 차이를 주어 눈이 편하고 깔끔하게 다듬었습니다. 주의를 끌어야 하는 안내에만 따뜻한 앰버(`#7A3E05`)를 남겼습니다.
 - 로고는 받은 이미지에서 검은 여백(휴대폰 화면 상하단)을 잘라 정사각형으로 다시 저장한 `assets/logo.png`(512×512)입니다. 파비콘·홈 화면 아이콘·공유 이미지(`og-image.png`)도 같은 로고와 파랑으로 맞췄습니다.
 - 썸네일은 전부 **직접 그린 SVG**라서 깨지거나 외부 링크가 죽을 일이 없습니다.
 - 어르신도 읽기 쉽도록 본문 17px, 줄 간격 1.72, 상단 **글씨 크게** 버튼(19px)을 두었습니다.
