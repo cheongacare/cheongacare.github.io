@@ -94,13 +94,13 @@ strong { font-weight: 700; }
 .brand-sm { gap: 7px; min-height: 40px; }
 .brand-sm img { width: 26px; height: 26px; border-radius: 8px; }
 .brand-sm .brand-name { font-size: .95rem; }
-@media (max-width: 379px) { .brand-sm .brand-name { display: none; } }
+@media (max-width: 439px) { .brand-sm .brand-name { display: none; } }
 .topbar-actions { margin-left: auto; display: flex; align-items: center; gap: 6px; }
 .icon-btn {
   min-height: 40px; padding: 0 12px;
   border: 1px solid var(--line-strong); background: #fff; color: var(--ink-soft);
   border-radius: 999px; font-size: .84rem; font-weight: 700; cursor: pointer;
-  font-family: inherit;
+  font-family: inherit; white-space: nowrap;
 }
 .icon-btn:hover { border-color: var(--brand-line-strong); background: var(--brand-soft-2); }
 .icon-btn[aria-pressed="true"] { background: var(--brand-soft); border-color: var(--brand-line-strong); color: var(--brand-dark); }
@@ -109,6 +109,7 @@ strong { font-weight: 700; }
   display: inline-flex; align-items: center; gap: 6px;
   min-height: 40px; padding: 0 12px 0 8px; margin-left: -8px;
   border-radius: 999px; color: var(--ink-soft); font-weight: 700; font-size: .9rem;
+  white-space: nowrap; flex: 0 0 auto;
 }
 .backlink:hover { background: var(--brand-soft-2); text-decoration: none; }
 
