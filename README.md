@@ -3,7 +3,7 @@
 춘천시 방문요양 전문기관 **청아실버케어센터**의 개업 전 정보 사이트입니다.
 네이버 블로그(https://m.blog.naver.com/topsilvercare)의 글 59개를 2026년 12월 기준으로 다시 확인해 정리했고, 무료 정적 호스팅(GitHub Pages 등)에 그대로 올릴 수 있게 만들었습니다.
 
-- 외부 라이브러리·CDN 없음 (CSS 1개, JS 1개, 이미지 7개 모두 로컬)
+- 외부 라이브러리·CDN 없음 (CSS 1개, JS 2개, 이미지 7개 모두 로컬)
 - 모바일 우선 반응형, 휴대폰 홈 화면에 추가하면 앱처럼 열림(PWA 매니페스트)
 - 모든 정보가 이미지가 아닌 **글·표·Q&A**로 들어 있어 검색엔진과 AI 검색이 읽고 인용할 수 있음
 
@@ -55,9 +55,9 @@ sites/topsilvercare/
 ## 3. 배포 직후 반드시 바꿀 것 (5분)
 
 ### 3-1. 주소 `YOUR-ID` 교체
-`YOUR-ID.github.io`가 들어간 곳을 실제 주소로 바꿉니다. (총 6개 파일)
+`YOUR-ID.github.io`가 들어간 곳을 실제 주소로 바꿉니다. (총 7개 파일)
 
-- `index.html`, `insurance.html`, `service.html`, `caregiver.html`, `family.html`, `chuncheon.html`
+- `index.html`, `insurance.html`, `service.html`, `grading.html`, `caregiver.html`, `family.html`, `chuncheon.html`
   → `<link rel="canonical">`, `og:url`, `og:image`, JSON-LD 안의 URL
 - `robots.txt` → `Sitemap:`
 - `sitemap.xml` → `<loc>` 6개
