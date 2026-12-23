@@ -444,6 +444,11 @@
 - `sites/topsilvercare-preview/index.html`은 12-18 이전 구버전 상태라 건드리지 않았습니다. 이번 최신화는 실제 사이트(`sites/topsilvercare/`, `https://cheongacare.github.io/`) 기준으로 갱신 완료입니다.
 - 2027년 월 한도액·수가 등은 2026. 12. 23. 기준으로 확정 발표를 확인하지 못해 반영하지 않았습니다(2026년 기준 유지).
 
+### 13-6. 배포 확인
+
+- 2026-12-23 커밋 `c28564e64f33c11847414a84129683aa184ef1e5`으로 `main` 브랜치에 6개 파일(`index.html`, `insurance.html`, `service.html`, `llms.txt`, `sitemap.xml`, `UPDATE_LOG.md`)을 올렸습니다. GitHub Pages 빌드 상태 `built`(2026-12-23 00:37:21Z).
+- 실제 주소 HTTP 200 확인 — `index.html`, `insurance.html`, `service.html`, `llms.txt`, `sitemap.xml`, `UPDATE_LOG.md`. 수정 내용(2027년 보험료율 0.9994% 확정, 연말정산 문항, 복지용구 문항, 전체 질문 48개)이 실제 페이지에 반영된 것을 확인했습니다.
+
 ---
 
 *이 대장은 홈페이지 `sites/topsilvercare/` 폴더 안에 있으며, 배포하면 `UPDATE_LOG.md` 주소로도 열립니다. 수정할 때는 이 표의 ‘반영’ 열을 보고 해당 페이지를 고치면 됩니다.*
