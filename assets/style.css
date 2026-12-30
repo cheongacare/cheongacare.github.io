@@ -326,6 +326,24 @@ li::marker { color: #8FA1B8; }
 .note.warn strong { color: var(--accent); }
 .note p:last-child, .note ul:last-child { margin-bottom: 0; }
 
+/* ---------- 최근 소식 박스 (첫 화면) ---------- */
+.news-box { padding: 13px 15px 11px; }
+.news-box > strong { display: block; font-size: .92rem; margin-bottom: 2px; }
+.news-mini { list-style: none; padding: 0; margin: 0; }
+.news-mini li {
+  margin: 0; padding: 8px 0; border-bottom: 1px solid var(--line);
+  display: flex; gap: 9px; align-items: baseline;
+}
+.news-mini li:last-child { border-bottom: 0; }
+.news-date {
+  flex: 0 0 auto; font-size: .78rem; font-weight: 800; color: var(--teal-ink);
+  font-variant-numeric: tabular-nums;
+}
+.news-mini a { color: var(--ink-soft); font-size: .91rem; font-weight: 700; line-height: 1.45; text-decoration: none; }
+.news-mini a:hover { text-decoration: underline; }
+.news-more { margin: 4px 0 0; text-align: right; font-size: .85rem; font-weight: 800; }
+.news-more a { color: var(--teal-dark); text-decoration: none; }
+
 .small { font-size: .85rem; color: var(--muted); }
 .tag {
   display: inline-block; font-size: .74rem; font-weight: 800;
