@@ -199,7 +199,7 @@ strong { font-weight: 700; }
   min-height: 116px;
   transition: background .15s ease;
 }
-/* 5대 백과 카드 — 청록 계열 농도 변화 + 5번(춘천) 카드에만 황금 포인트 */
+/* 5대 백과 카드 — 청록 계열 농도 변화 + 5번(춘천) 카드에만 웜 크림·샌드 골드 포인트 */
 .cardlist > li:nth-child(1) .card { --card-accent: #0A6654; --card-tint: #EAF5F2; --card-strip: linear-gradient(180deg, #0D7A64, #095C4B); }
 .cardlist > li:nth-child(2) .card { --card-accent: #0B6E5A; --card-tint: #E7F4EF; --card-strip: linear-gradient(180deg, #108870, #0B6E5A); }
 .cardlist > li:nth-child(3) .card { --card-accent: #095C4B; --card-tint: #E6F2EE; --card-strip: linear-gradient(180deg, #0D7A64, #108870); }
