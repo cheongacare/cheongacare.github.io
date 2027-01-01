@@ -26,6 +26,7 @@
 
 - 이전 이름이 들어 있던 네이버 블로그 링크(옛 블로그 아이디)는 새 이름 정비 전까지 사이트(JSON-LD `sameAs`·`llms.txt`)에서 뺐습니다. 블로그 주소를 정비하면 다시 연결합니다.
 - 2027-01-01 23:03 사용자 최종 확정으로 로고 신호등 겉색을 황금 노랑에서 **따뜻한 크림색(`#ECE0C4`)**으로 바꾸고(`cream-*` 원본 사용), CSS 포인트 색도 크림·샌드 골드(`#C9B07A`·`#F4EDE0`·`#5E4B22`)로 조정해 추가 커밋했습니다.
+- 2027-01-01 23:18: 2027-01-01 청록(#0E9F82) 테두리 크림 신호등 로고 자산 교체 — `assets/`의 `logo-header.png`·`logo.png`·`logo-master.png`·`favicon-32.png`·`apple-touch-icon.png`·`icon-192.png`·`icon-512.png`·`icon-maskable-512.png`·`og-image.png`만 교체(HTML·CSS·JS 변경 없음).
 - 옛 이름(`청아`, `cheongacare`, `topsilvercare`, `rchan`)은 이 이력 기록 한 줄을 빼고 사이트 파일 전체에서 0건입니다.
 - 기존 `[개업 후 입력]` 자리표시자(주소·전화·운영시간·인사말·실사진)는 그대로 두었습니다.
 
