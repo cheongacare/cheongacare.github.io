@@ -1,4 +1,4 @@
-# 청아실버케어센터 — 춘천 방문요양 정보백과
+# 춘천알찬방문요양 — 춘천 방문요양 정보백과
 # 개업 준비 중 공개 정보 페이지입니다.
 
 User-agent: *
@@ -29,5 +29,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# 배포 후 실제 주소로 바꿔 주세요.
-Sitemap: https://cheongacare.github.io/sitemap.xml
+Sitemap: https://alchancare.github.io/sitemap.xml
