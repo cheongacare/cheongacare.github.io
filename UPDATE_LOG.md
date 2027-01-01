@@ -18,13 +18,14 @@
 | 주소 | `cheongacare.github.io` | **`alchancare.github.io`** (GitHub 계정명·저장소명 모두 변경) |
 | 로컬 폴더 | `sites/topsilvercare/` | **`sites/alchancare/`** (이전 폴더는 그대로 보존) |
 | 사이트 제목 | (이전 상호) \| 춘천 방문요양 정보백과 | **`춘천알찬방문요양 \| 춘천 방문요양 정보백과`** (서브페이지는 `페이지명 \| 춘천알찬방문요양`) |
-| 로고 | 파란 원형 로고 | 가로형 `assets/logo-header.png`(헤더), 정방형 `assets/logo-master.png`(센터 소개·홈 푸터), 아이콘 `assets/logo.png`·`icon-192/512`·`icon-maskable-512`·`apple-touch-icon`·`favicon-32` |
+| 로고 | 파란 원형 로고 | **크림색 신호등** 최종안(2027-01-01 23:03 확정). 가로형 `assets/logo-header.png`(헤더), 정방형 `assets/logo-master.png`(센터 소개·홈 푸터), 아이콘 `assets/logo.png`·`icon-192/512`·`icon-maskable-512`·`apple-touch-icon`·`favicon-32` |
 | og 이미지 | 이전 로고·파랑 | `assets/og-image.png` (가로 배너 원본을 1200×630 아이보리 캔버스 중앙 배치) |
-| 색감 | 짙은 블루 + 민트·청록 | **연한 아이보리 `#FAFBF5` ↔ 순백 `#FFFFFF`** 교차, 따뜻한 테두리 `#E5E2D8`, 메인 **딥 틸 `#0D7A64`**(hover `#095C4B`, 연한 배경 `#EAF5F2`, 히어로 `#095848→#0D7A64→#108870`), 포인트 **황금 `#E6A704`**(연한 배경 `#FDF5DD`, 글씨 `#6E4E00`), 본문 `#1E2226`·보조 회색 `#52585E`, 경고 빨강 `#C92D2B`(`#FCECEB`) |
+| 색감 | 짙은 블루 + 민트·청록 | **연한 아이보리 `#FAFBF5` ↔ 순백 `#FFFFFF`** 교차, 따뜻한 테두리 `#E5E2D8`, 메인 **딥 틸 `#0D7A64`**(hover `#095C4B`, 연한 배경 `#EAF5F2`, 히어로 `#095848→#0D7A64→#108870`), 포인트 **웜 크림·샌드 골드 `#C9B07A`**(연한 배경 `#F4EDE0`, 글씨 `#5E4B22`), 본문 `#1E2226`·보조 회색 `#52585E`, 경고 빨강 `#C92D2B`(`#FCECEB`) |
 | manifest | theme `#0F346E`, bg `#FFFFFF`, start_url `./` | name 춘천알찬방문요양 · short_name 알찬방문요양 · theme `#0D7A64` · bg `#FAFBF5` · start_url `/` |
 | 배포 | REST API 업로드 | 동일(변경 후 `alchancare/alchancare.github.io`에 커밋) |
 
 - 이전 이름이 들어 있던 네이버 블로그 링크(옛 블로그 아이디)는 새 이름 정비 전까지 사이트(JSON-LD `sameAs`·`llms.txt`)에서 뺐습니다. 블로그 주소를 정비하면 다시 연결합니다.
+- 2027-01-01 23:03 사용자 최종 확정으로 로고 신호등 겉색을 황금 노랑에서 **따뜻한 크림색(`#ECE0C4`)**으로 바꾸고(`cream-*` 원본 사용), CSS 포인트 색도 크림·샌드 골드(`#C9B07A`·`#F4EDE0`·`#5E4B22`)로 조정해 추가 커밋했습니다.
 - 옛 이름(`청아`, `cheongacare`, `topsilvercare`, `rchan`)은 이 이력 기록 한 줄을 빼고 사이트 파일 전체에서 0건입니다.
 - 기존 `[개업 후 입력]` 자리표시자(주소·전화·운영시간·인사말·실사진)는 그대로 두었습니다.
 

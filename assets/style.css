@@ -1,10 +1,10 @@
 /* 춘천알찬방문요양 (ALCHAN CARE) — 춘천 방문요양 정보백과
    연한 아이보리(#FAFBF5 · 로고 바탕과 같은 색)와 순백(#FFFFFF)을 번갈아 두고
-   딥 틸·청록(#0D7A64)을 메인으로, 황금 노랑(#E6A704)을 포인트로 절제해 씁니다.
+   딥 틸·청록(#0D7A64)을 메인으로, 크림색 신호등 로고와 어울리는 웜 크림·샌드 골드(#C9B07A)를 포인트로 절제해 씁니다.
    외부 라이브러리 없이 동작하는 단일 스타일시트 (모바일 우선) */
 
 :root {
-  /* ── 브랜드 : 딥 틸·청록 (로고의 초록 계열) ── */
+  /* ── 브랜드 : 딥 틸·청록 (크림색 로고의 초록 계열) ── */
   --brand: #0D7A64;        /* 메인 (버튼·아이콘·강조) · 흰 바탕 5.3:1 */
   --brand-logo: #0D7A64;   /* 로고에서 추출한 딥 틸 (장식 전용) */
   --brand-dark: #095C4B;   /* 더 짙은 청록 · 제목/호버/고대비 7.9:1 */
@@ -15,12 +15,12 @@
   --brand-tint-2: #FAFBF5; /* 섹션 배경 (연한 아이보리 · 로고 바탕 #FAFBF5 와 동일) */
   --brand-line: #E5E2D8;   /* 따뜻한 얇은 테두리 */
   --brand-line-strong: #B9D6CE; /* 열림·호버 상태 테두리 (연한 청록) */
-  /* ── 포인트 : 황금 노랑 (배지·밑줄·하이라이트에 절제 사용) ── */
-  --gold: #E6A704;         /* 장식 전용 (글씨에 쓰지 않음 · 흰 바탕 2.1:1) */
-  --gold-dark: #6E4E00;    /* 연한 노랑 바탕 위 글씨 7.1:1 · 흰 바탕 7.6:1 */
-  --gold-soft: #FDF5DD;    /* 연한 황금 배경 */
-  --gold-soft-2: #FEFAF0;  /* 아주 연한 황금 틴트 */
-  --gold-line: #EFDDAE;    /* 은은한 황금 테두리 */
+  /* ── 포인트 : 웜 크림·샌드 골드 (크림색 로고와 어울리는 차분한 포인트 · 절제 사용) ── */
+  --gold: #C9B07A;         /* 샌드 골드 장식 전용 (글씨에 쓰지 않음 · 흰 바탕 2.1:1) */
+  --gold-dark: #5E4B22;    /* 연한 크림 바탕 위 글씨 7.2:1 · 흰 바탕 8.4:1 */
+  --gold-soft: #F4EDE0;    /* 연한 크림 배경 */
+  --gold-soft-2: #FAF6EC;  /* 아주 연한 크림 틴트 */
+  --gold-line: #E0D2B2;    /* 은은한 크림 테두리 */
   /* ── 히어로 (딥 틸 그라데이션) ── */
   --hero-1: #095848;
   --hero-2: #0D7A64;
@@ -140,7 +140,7 @@ strong { font-weight: 700; }
   padding: 28px 20px 22px;
   color: #FFFFFF;
   background:
-    radial-gradient(80% 110% at 100% 0%, rgba(230, 167, 4, .20) 0%, rgba(230, 167, 4, 0) 52%),
+    radial-gradient(80% 110% at 100% 0%, rgba(201, 176, 122, .30) 0%, rgba(201, 176, 122, 0) 52%),
     radial-gradient(80% 110% at 0% 100%, rgba(16, 136, 112, .55) 0%, rgba(16, 136, 112, 0) 60%),
     linear-gradient(150deg, var(--hero-1) 0%, var(--hero-2) 56%, var(--hero-3) 100%);
   border: 1px solid rgba(255, 255, 255, .14);
@@ -161,8 +161,8 @@ strong { font-weight: 700; }
 .hero > * { position: relative; z-index: 1; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 6px;
-  background: rgba(9, 52, 44, .38); color: #FFF3CC;
-  border: 1px solid rgba(230, 167, 4, .70);
+  background: rgba(9, 52, 44, .40); color: #F6EFDD;
+  border: 1px solid rgba(201, 176, 122, .85);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14);
   font-size: .78rem; font-weight: 800; letter-spacing: .02em;
   padding: 6px 12px; border-radius: 999px;
@@ -182,7 +182,7 @@ strong { font-weight: 700; }
   color: #F4FCF9; font-size: .82rem; font-weight: 600;
 }
 .hero-meta span { display: inline-flex; align-items: center; gap: 5px; }
-.dot { width: 4px; height: 4px; border-radius: 50%; background: #F1C453; display: inline-block; }
+.dot { width: 4px; height: 4px; border-radius: 50%; background: #D8C69C; display: inline-block; }
 
 /* ---------- 카드 목록 ---------- */
 .cardlist {
@@ -204,7 +204,7 @@ strong { font-weight: 700; }
 .cardlist > li:nth-child(2) .card { --card-accent: #0B6E5A; --card-tint: #E7F4EF; --card-strip: linear-gradient(180deg, #108870, #0B6E5A); }
 .cardlist > li:nth-child(3) .card { --card-accent: #095C4B; --card-tint: #E6F2EE; --card-strip: linear-gradient(180deg, #0D7A64, #108870); }
 .cardlist > li:nth-child(4) .card { --card-accent: #0A6654; --card-tint: #EEF7F3; --card-strip: linear-gradient(180deg, #0A6654, #108870); }
-.cardlist > li:nth-child(5) .card { --card-accent: #6E4E00; --card-tint: #FDF5DD; --card-strip: linear-gradient(180deg, #E6A704, #C99003); }
+.cardlist > li:nth-child(5) .card { --card-accent: #5E4B22; --card-tint: #F4EDE0; --card-strip: linear-gradient(180deg, #D2BC8C, #B39A62); }
 .card::before {
   content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 4px;
   border-radius: 0 4px 4px 0; background: var(--card-strip, linear-gradient(180deg, #0D7A64, #095C4B));
@@ -213,7 +213,7 @@ strong { font-weight: 700; }
 .card:active { transform: scale(.995); }
 .card-thumb {
   flex: 0 0 auto; width: 88px; height: 88px; border-radius: 18px;
-  background: linear-gradient(160deg, #F1FAF6 0%, #FDF6E1 100%);
+  background: linear-gradient(160deg, #F1FAF6 0%, #F7F1E4 100%);
   display: grid; place-items: center;
   overflow: hidden;
 }
@@ -287,6 +287,8 @@ strong { font-weight: 700; }
 }
 /* 짝수 섹션은 연한 아이보리(#FAFBF5) — 페이지 바탕과 같은 색으로 테두리만 남깁니다 */
 .section:nth-of-type(even):not(.cta) { background: var(--brand-tint-2); border-color: var(--brand-line); }
+/* 센터 소개는 로고 원본(logo-master.png) 바탕 #FAFBF5 와 같은 색으로 두어 로고가 경계 없이 이어지게 합니다 */
+#about.section { background: var(--brand-tint-2); }
 .section > h2 {
   color: var(--brand-dark);
   font-size: 1.24rem; letter-spacing: -0.025em; line-height: 1.4;
@@ -376,8 +378,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .qa summary {
   list-style: none; cursor: pointer; padding: 15px 44px 15px 16px;
   font-weight: 700; font-size: .97rem; line-height: 1.5; position: relative;
-  min-height: var(--tap); display: flex; align-items: center;
+  min-height: var(--tap); display: block;
 }
+.qa summary .q { white-space: nowrap; }
+.qa summary .tag { white-space: nowrap; }
 .qa summary::-webkit-details-marker { display: none; }
 .qa summary::after {
   content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-52%);
@@ -605,18 +609,14 @@ html.large .drawer-link { font-size: 1.02rem; }
 .footer .disclaimer { margin-top: 14px; font-size: .8rem; line-height: 1.65; }
 
 /* ---------- 큰 로고 원본 (여유 있는 자리 전용) ----------
-   logo-master.png 는 #FAFBF5 종이 결 바탕 위에 로고가 놓인 1024×1024 원본입니다.
-   가장자리를 부드럽게 지워(radial mask) 페이지 바탕 #FAFBF5 와 이어지게 합니다. */
-.logo-master {
-  display: block; margin: 0 auto;
-  width: min(86%, 330px); height: auto;
-  -webkit-mask-image: radial-gradient(closest-side, #000 68%, rgba(0, 0, 0, 0) 99%);
-  mask-image: radial-gradient(closest-side, #000 68%, rgba(0, 0, 0, 0) 99%);
-}
-.about-brand { margin: 0 0 6px; text-align: center; }
-.about-brand .logo-master { width: min(82%, 300px); }
+   logo-master.png(1024×1024)는 크림색 신호등 로고를 #FAFBF5 종이 결 바탕 위에 크게 담은 원본입니다.
+   바탕 평균색이 페이지 아이보리(#FAFBF5)와 같아 네모 테두리 없이 이어지고, 그림이 가장자리까지
+   닿아 있어 마스크를 씌우지 않습니다. 놓는 자리(센터 소개·푸터)의 배경도 #FAFBF5 여야 합니다. */
+.logo-master { display: block; margin: 0 auto; height: auto; }
+.about-brand { margin: 0 0 10px; text-align: center; }
+.about-brand .logo-master { width: min(62%, 230px); }
 .footer-brand { margin: 0 0 12px; }
-.footer-brand .logo-master { width: min(70%, 230px); margin: 0 0 4px; }
+.footer-brand .logo-master { width: min(46%, 150px); margin: 0 0 6px; }
 
 /* ---------- 핵심 숫자 블록 ---------- */
 .key {
@@ -665,11 +665,11 @@ details.more .more-body ul, details.more .more-body ol { margin: 0 0 7px; }
 ul.tight { list-style: none; padding: 0; margin: 0; }
 ul.tight li {
   padding: 10px 0; border-bottom: 1px solid var(--line); margin: 0;
-  display: flex; gap: 10px; align-items: flex-start;
+  display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: flex-start;
 }
 ul.tight li:last-child { border-bottom: 0; }
 ul.tight li b { color: var(--brand-dark); white-space: nowrap; }
-ul.tight li .t { font-size: .93rem; color: var(--ink-soft); }
+ul.tight li .t { flex: 1 1 170px; min-width: 0; font-size: .93rem; color: var(--ink-soft); }
 
 /* ---------- 이용 절차 스텝 ---------- */
 .steps {
@@ -778,7 +778,7 @@ ul.tight li .t { font-size: .93rem; color: var(--ink-soft); }
 /* ---------- 자가진단 문항 ---------- */
 .quiz-progress { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: .86rem; font-weight: 700; color: var(--brand-dark); }
 .quiz-progress .bar { flex: 1; height: 8px; border-radius: 999px; background: #DCEFE9; overflow: hidden; }
-.quiz-progress .bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #0D7A64, #E6A704); border-radius: 999px; transition: width .25s ease; }
+.quiz-progress .bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #0D7A64, #C9B07A); border-radius: 999px; transition: width .25s ease; }
 fieldset.quiz-q {
   margin: 0; border: 1px solid var(--brand-line); border-radius: 18px;
   background: #fff; padding: 14px 14px 12px; box-shadow: var(--shadow-sm);
@@ -828,7 +828,7 @@ fieldset.quiz-q .q-help { margin: 4px 0 10px; font-size: .84rem; color: var(--mu
   .cta-actions { grid-template-columns: repeat(3, 1fr); }
   .cta-bar { display: none; }
   .toast { bottom: 28px; }
-  .about-brand .logo-master { width: min(70%, 340px); }
+  .about-brand .logo-master { width: 240px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -846,5 +846,4 @@ fieldset.quiz-q .q-help { margin: 4px 0 10px; font-size: .84rem; color: var(--mu
   .hero .eyebrow { background: #fff; color: var(--brand-dark); border-color: #ccc; box-shadow: none; }
   .hero::before, .hero::after { display: none; }
   .cardlist, .panel { box-shadow: none; border: 1px solid #ddd; }
-  .logo-master { -webkit-mask-image: none; mask-image: none; }
 }
